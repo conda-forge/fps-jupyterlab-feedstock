@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.11.4"
+  version: "0.12.0"
 
 package:
   name: fps-jupyterlab
@@ -9,7 +9,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/f/fps-jupyterlab/fps_jupyterlab-${{ version }}.tar.gz
-    sha256: 57159f3ab71b77dfbab881a1d7c2364398c7d3c515542b4c23bc47a12d453c53
+    sha256: aa2d2a5c39e06e5874ff1532a0936a4b964d8ae6b56d8de0c118c7a48bc8af59
 
 build:
   noarch: python
